@@ -2,7 +2,7 @@
 
 PyTorch implementation of the RETAIN architecture (Choi et al., 2016) for sequential clinical event prediction over longitudinal patient visit histories.
 
-**[View Notebook](HW4_RETAIN.ipynb)** · Part of [DL4Health](https://github.com/mohassan99/DL4Health) · CS 598, UIUC MCS-DS
+Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
 
 ---
 
@@ -48,6 +48,3 @@ RETAIN's interpretability (attention weights → explainable predictions) makes 
 
 ## Dataset
 Synthesized from [MIMIC-III](https://mimic.physionet.org/) — 1,000 patients, 619 unique ICD-9 codes, binary heart failure label.
-
-## Course
-CS 598 — Deep Learning for Healthcare · University of Illinois Urbana-Champaign · MCS-DS (School of Engineering)
