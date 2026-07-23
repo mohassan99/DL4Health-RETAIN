@@ -2,7 +2,7 @@
 
 PyTorch implementation of the RETAIN architecture (Choi et al., 2016) for sequential clinical event prediction over longitudinal patient visit histories.
 
-Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
+**[View Notebook](https://github.com/mohassan99/DL4Health/blob/main/retain-ehr-prediction.ipynb)** · Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
 
 ---
 
